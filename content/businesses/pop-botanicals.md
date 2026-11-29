@@ -1,12 +1,12 @@
 ---
 tier: free
-title: POP Botanicals
-slug: pop-botanicals
+title: POP Botanicals Herbal Apothecary
+slug: pop-botanicals-herbal-apothecary
 blurb: ''
 image: ''
 address:
-  street: Mangawhai
-  suburb: Mangawhai
+  street: 13 Moir Street
+  suburb: Mangawhai Village
   postcode: '0505'
   country: NZ
 phone: ''
@@ -21,9 +21,11 @@ socials:
   youtube: ''
 categories:
   - health-practitioners
+  - retail
 tags:
   - Naturopath
   - Herbalist
+hours: ''
 nzbn: ''
 last_verified: 2026-09-20
 status: active
