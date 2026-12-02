@@ -13,7 +13,7 @@ phone: '+6421804767'
 email: morganmowingandmaintenance@gmail.com
 website: ''
 socials:
-  facebook: https://www.facebook.com/morgan.mowing/
+  facebook: ''
   instagram: ''
   x: ''
   linkedin: ''
