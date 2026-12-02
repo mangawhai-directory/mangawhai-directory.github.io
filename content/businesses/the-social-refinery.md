@@ -24,6 +24,8 @@ categories:
 tags:
   - Social Media
   - Brand Refinement
+  - Photography
+  - Content Creation
 hours: ''
 nzbn: ''
 last_verified: 2026-12-02
