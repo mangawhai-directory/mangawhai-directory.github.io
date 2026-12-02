@@ -1,9 +1,9 @@
 ---
-tier: free
+tier: paid
 title: Roger Bull Osteopath
 slug: roger-bull-osteopath
-blurb: ''
-image: ''
+blurb: Roger Bull offers professional osteopathic care to support pain relief, restore mobility and enhance overall health and wellbeing. Taking a hands-on, personalised approach, Roger works with each individual to address musculoskeletal concerns, support injury recovery and encourage better movement and function throughout the body.
+image: /uploads/Roger logo 1.webp
 address:
   street: Mangawhai
   suburb: Mangawhai
