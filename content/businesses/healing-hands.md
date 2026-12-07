@@ -10,7 +10,7 @@ address:
   postcode: '0505'
   country: NZ
 phone: '+64226740675'
-email: ''
+email: healingstudioinmangawhai@gmail.com
 website: ''
 socials:
   facebook: https://www.facebook.com/p/Healing-Hands-61560406713382/
